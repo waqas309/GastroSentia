@@ -1,0 +1,8 @@
+Analysis,Finding
+Total evaluated reviews,5000
+Correct predictions,4232
+Incorrect predictions,768
+Error percentage,15.36%
+Most difficult sentiment class,Neutral
+Largest error pattern,Positive predicted as Neutral (350 reviews)
+Main observed challenge,"Mixed sentiment, ambiguous wording, and disagreement between review text and Yelp star-based labels"

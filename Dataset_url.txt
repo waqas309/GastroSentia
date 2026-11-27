@@ -1,0 +1,8 @@
+URL OF DATASET:
+https://business.yelp.com/data/resources/open-dataset/
+
+the datset was in json format and was very huge data so, we have converted into csv and tained the models on 5000 data so
+ 
+converted and cleand  dataste ,tarined model results is not uploaded because its size is too large, its uplaoded on cloud the link is given below
+
+https://drive.google.com/drive/u/1/my-drive
